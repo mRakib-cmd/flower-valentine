@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Habiba ❤️</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  height:100vh;
+  background:
+    radial-gradient(circle at bottom, #020617 10%, #000 60%),
+    linear-gradient(to top, #020617, #000);
+  overflow:hidden;
+  font-family:'Segoe UI', sans-serif;
+  color:#e5e7eb;
+}
+
+/* ---------- HEADER TEXT ---------- */
+.header{
+  position:absolute;
+  top:30px;
+  width:100%;
+  text-align:center;
+}
+
+.header h1{
+  font-size:clamp(24px,5vw,34px);
+  letter-spacing:2px;
+  opacity:0;
+  animation:fadeIn 2s ease forwards;
+}
+
+.header h2{
+  margin-top:12px;
+  font-size:clamp(18px,4vw,26px);
+  color:#fda4af;
+  opacity:0;
+  animation:fadeIn 2s ease forwards;
+  animation-delay:2.5s;
+}
+
+/* ---------- SIGNATURE ---------- */
+.signature{
+  position:absolute;
+  bottom:30px;
+  width:100%;
+  text-align:center;
+  font-size:16px;
+  color:#c7d2fe;
+  letter-spacing:1px;
+  opacity:0;
+  animation:fadeIn 2s ease forwards;
+  animation-delay:5s;
+}
+
+/* ---------- FIREFLIES ---------- */
+.firefly{
+  position:absolute;
+  width:4px;
+  height:4px;
+  background:#67e8f9;
+  border-radius:50%;
+  filter:blur(1px);
+  animation:float 8s linear infinite,
+            glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes float{
+  from{ transform:translateY(0); opacity:0; }
+  to{ transform:translateY(-350px); opacity:1; }
+}
+
+@keyframes glow{
+  from{ box-shadow:0 0 4px #67e8f9; }
+  to{ box-shadow:0 0 12px #67e8f9; }
+}
+
+/* ---------- FLOWER FIELD ---------- */
+.field{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:clamp(60px,12vw,140px);
+}
+
+/* ---------- FLOWER ---------- */
+.flower{
+  position:relative;
+  animation:sway 5s ease-in-out infinite;
+}
+
+.flower.small{ scale:.85; opacity:.85; }
+.flower.big{ scale:1.1; }
+
+@keyframes sway{
+  0%{ transform:rotate(-2deg); }
+  50%{ transform:rotate(2deg); }
+  100%{ transform:rotate(-2deg); }
+}
+
+/* ---------- STEM ---------- */
+.stem{
+  width:6px;
+  height:220px;
+  background:linear-gradient(to top,#14532d,#22c55e);
+  border-radius:10px;
+  margin:auto;
+  box-shadow:0 0 8px rgba(34,197,94,.4);
+}
+
+/* ---------- LEAVES ---------- */
+.leaf{
+  position:absolute;
+  width:42px;
+  height:20px;
+  background:#22c55e;
+  border-radius:50%;
+  top:130px;
+}
+
+.leaf.left{ left:-38px; transform:rotate(-30deg); }
+.leaf.right{ right:-38px; transform:rotate(30deg); }
+
+/* ---------- PETALS ---------- */
+.petal{
+  position:absolute;
+  width:52px;
+  height:52px;
+  background:radial-gradient(circle,#7dd3fc,#22d3ee);
+  border-radius:50%;
+  top:-30px;
+  left:50%;
+  transform-origin:bottom center;
+  filter:drop-shadow(0 0 14px #67e8f9);
+  scale:0;
+  animation:bloom 1.8s ease forwards;
+}
+
+.petal:nth-child(1){ transform:translateX(-50%) rotate(0deg);   animation-delay:.2s;}
+.petal:nth-child(2){ transform:translateX(-50%) rotate(72deg);  animation-delay:.4s;}
+.petal:nth-child(3){ transform:translateX(-50%) rotate(144deg); animation-delay:.6s;}
+.petal:nth-child(4){ transform:translateX(-50%) rotate(216deg); animation-delay:.8s;}
+.petal:nth-child(5){ transform:translateX(-50%) rotate(288deg); animation-delay:1s;}
+
+@keyframes bloom{
+  to{ scale:1; }
+}
+
+/* ---------- CENTER ---------- */
+.center{
+  position:absolute;
+  width:18px;
+  height:18px;
+  background:#fde047;
+  border-radius:50%;
+  top:-6px;
+  left:50%;
+  transform:translateX(-50%);
+  box-shadow:0 0 10px #fde047;
+}
+
+/* ---------- FADE ---------- */
+@keyframes fadeIn{
+  to{ opacity:1; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Happy Valentine’s Day</h1>
+  <h2>Habiba ❤️ I love you</h2>
+</div>
+
+<!-- FIREFLIES -->
+<div class="firefly" style="left:15%; animation-delay:0s;"></div>
+<div class="firefly" style="left:30%; animation-delay:2s;"></div>
+<div class="firefly" style="left:50%; animation-delay:4s;"></div>
+<div class="firefly" style="left:70%; animation-delay:1s;"></div>
+<div class="firefly" style="left:85%; animation-delay:3s;"></div>
+
+<!-- FLOWERS -->
+<div class="field">
+
+  <div class="flower small">
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="petal"></div><div class="petal"></div>
+    <div class="center"></div>
+    <div class="stem"></div>
+    <div class="leaf left"></div>
+    <div class="leaf right"></div>
+  </div>
+
+  <div class="flower big">
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="petal"></div><div class="petal"></div>
+    <div class="center"></div>
+    <div class="stem"></div>
+    <div class="leaf left"></div>
+    <div class="leaf right"></div>
+  </div>
+
+  <div class="flower small">
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="petal"></div><div class="petal"></div>
+    <div class="center"></div>
+    <div class="stem"></div>
+    <div class="leaf left"></div>
+    <div class="leaf right"></div>
+  </div>
+
+</div>
+
+<!-- SIGNATURE -->
+<div class="signature">— Rakib</div>
+
+</body>
+</html>
